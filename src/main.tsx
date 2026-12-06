@@ -1,5 +1,9 @@
-import {createRoot} from 'react-dom/client';
-import App from './App.tsx';
+import { createRoot } from 'react-dom/client';
+import { RegistrationGate } from './components/RegistrationGate';
+import { installMarketSignalReplacementPolicy } from './services/installMarketSignalReplacementPolicy';
 import './index.css';
 
-createRoot(document.getElementById('root')!).render(<App />);
+// Install synchronously before the broadcaster's delayed initialization.
+installMarketSignalReplacementPolicy();
+
+createRoot(document.getElementById('root')!).render(<RegistrationGate />);
