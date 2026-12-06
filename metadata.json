@@ -1,0 +1,6 @@
+{
+  "name": "LomsTrade AI",
+  "description": "Plateforme de Trading & Analyse Deriv (Comptes Réel et Démo) : Exécution d'ordres, Auto-Trader Bot multi-stratégies, streaming ticks et graphiques temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
